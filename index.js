@@ -2,7 +2,7 @@ const myCheck = document.getElementById("flexSwitchCheckDisabled");
 const wrapper = document.querySelector('.wrapper');
 const wrapperFallback = document.querySelector('.wrapper-fallback');
 
-const currentUrl = "https://telemost.yandex.ru/j/94680501684144";
+const currentUrl = "";
 
 
 function goLink(url) {
